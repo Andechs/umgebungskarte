@@ -1,6 +1,6 @@
 # Umgebungskarte
 
-Interaktive Karte: Alle Städte mit mehr als 50.000 Einwohnern, die ab einem Zentrum (Start: Unna) mit dem Pkw in höchstens 6 Stunden erreichbar sind.
+Interaktive Karte: Alle Städte mit mehr als 50.000 Einwohnern, die ab einem Zentrum (Start: Dortmund) mit dem Pkw in höchstens 6 Stunden erreichbar sind.
 
 ## Benutzung
 
@@ -18,4 +18,4 @@ Interaktive Karte: Alle Städte mit mehr als 50.000 Einwohnern, die ab einem Zen
 - Sehenswürdigkeiten, Bilder, Texte: Wikipedia (de) und Wikimedia Commons
 - Küstenlinie: Natural Earth (über jsDelivr, `world-atlas`), mit eingebetteter Ersatzkarte
 
-Die Unna-Ansicht beim Start ist eingebettet und braucht kein Netz. Die öffentlichen Server können Anfragen drosseln, ein Zentrumwechsel dauert dann länger.
+Die Dortmund-Ansicht beim Start ist eingebettet und braucht kein Netz. Die öffentlichen Server können Anfragen drosseln, ein Zentrumwechsel dauert dann länger.
